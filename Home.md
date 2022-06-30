@@ -1,8 +1,10 @@
 # AR Mobile Fishing Game🐬의 세부 기능✨
 
 AR Mobile Fishing Game🐬은 아래와 같은 페이지 및 기능들로 구성됩니다. 
+
+<br/>
   
-## 목차 
+# 목차 
 >- [홈 화면](https://github.com/KUnity/AR_Mobile_Fishing_Game/wiki#홈-화면) 
 >- [NFT 불러오기 페이지](https://github.com/KUnity/AR_Mobile_Fishing_Game/wiki#NFT-불러오기-페이지) 
 >- [게임 플레이 화면](https://github.com/KUnity/AR_Mobile_Fishing_Game/wiki#게임-플레이-화면) 
