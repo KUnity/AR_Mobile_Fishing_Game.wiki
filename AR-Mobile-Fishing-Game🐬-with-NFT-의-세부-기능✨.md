@@ -1,4 +1,4 @@
-AR Mobile Fishing Game🐬 with NFT💰 은 아래와 같은 페이지 및 기능들로 구성됩니다. 
+**AR Mobile Fishing Game🐬 with NFT**은 아래와 같은 페이지 및 기능들로 구성됩니다. 
 
 <br/>
   
