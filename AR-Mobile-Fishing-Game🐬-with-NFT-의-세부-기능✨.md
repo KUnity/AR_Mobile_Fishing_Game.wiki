@@ -2,7 +2,7 @@
 
 <br/>
   
-# 목차 
+## 목차 
 >- [홈 화면](https://github.com/KUnity/AR_Mobile_Fishing_Game/wiki#홈-화면) 
 >- [NFT 불러오기 페이지](https://github.com/KUnity/AR_Mobile_Fishing_Game/wiki#NFT-불러오기-페이지) 
 >- [게임 플레이 화면](https://github.com/KUnity/AR_Mobile_Fishing_Game/wiki#게임-플레이-화면) 
