@@ -3,13 +3,13 @@
 AR Mobile Fishing Game🐬은 아래와 같은 페이지 및 기능들로 구성됩니다. 
   
 ## 목차 
->- [홈 화면](https://github.com/KUnity/AR_Mobile_Fishing_Game/wiki#%ED%99%88-%ED%99%94%EB%A9%B4) 
+>- [홈 화면](https://github.com/KUnity/AR_Mobile_Fishing_Game/wiki#홈-화면) 
 >- [NFT 불러오기 페이지](https://github.com/KUnity/AR_Mobile_Fishing_Game/wiki#NFT-불러오기-페이지) 
->- [게임 플레이 화면]() 
->- [상점]() 
->- [인벤토리 및 수족관]() 
->- [도감 및 랭킹]()
->- [서버 구현 방식]()
+>- [게임 플레이 화면](https://github.com/KUnity/AR_Mobile_Fishing_Game/wiki#게임-플레이-화면) 
+>- [상점](https://github.com/KUnity/AR_Mobile_Fishing_Game/wiki#상점) 
+>- [인벤토리 및 수족관](https://github.com/KUnity/AR_Mobile_Fishing_Game/wiki#인벤토리-및-수족관) 
+>- [도감 및 랭킹](https://github.com/KUnity/AR_Mobile_Fishing_Game/wiki#도감-및-랭킹)
+>- [서버 구현 방식](https://github.com/KUnity/AR_Mobile_Fishing_Game/wiki#서버-구현-방식)
 
 <br/>
 
