@@ -2,7 +2,7 @@
 
 <br/>
   
-## 목차 
+# 목차 
 >- [홈 화면](https://github.com/KUnity/AR_Mobile_Fishing_Game/wiki#홈-화면) 
 >- [NFT 불러오기 페이지](https://github.com/KUnity/AR_Mobile_Fishing_Game/wiki#NFT-불러오기-페이지) 
 >- [게임 플레이 화면](https://github.com/KUnity/AR_Mobile_Fishing_Game/wiki#게임-플레이-화면) 
@@ -13,33 +13,33 @@
 
 <br/>
 
-## 홈 화면 
+# 홈 화면 
 
 <br/>
 
 
-## NFT 불러오기 페이지 
+# NFT 불러오기 페이지 
 
 <br/>
 
-## 게임 플레이 화면 
+# 게임 플레이 화면 
 
 <br/>
 
-## 상점 
+# 상점 
 
 <br/>
 
-## 인벤토리 및 수족관
+# 인벤토리 및 수족관
 
  <br/>
 
 
-## 도감 및 랭킹 
+# 도감 및 랭킹 
 
 <br/>
 
 
-## 서버 구현 방식 
+# 서버 구현 방식 
 
 <br/>
