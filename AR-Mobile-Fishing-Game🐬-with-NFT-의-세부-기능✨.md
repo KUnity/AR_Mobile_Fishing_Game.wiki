@@ -1,45 +1,23 @@
-**AR Mobile Fishing Game🐬 with NFT**은 아래와 같은 페이지 및 기능들로 구성됩니다. 
+## 목차 
+> - [홈 화면]() 
+> - [NFT 불러오기]() 
+> - [게임 플레이 기능]() 
+> - [상점]()
+> - [인벤토리 및 수족관]() 
+> - [도감 및 랭킹]() 
+> - [서버]() 
 
-<br/>
-  
-# 목차 
->- [홈 화면](https://github.com/KUnity/AR_Mobile_Fishing_Game/wiki#홈-화면) 
->- [NFT 불러오기 페이지](https://github.com/KUnity/AR_Mobile_Fishing_Game/wiki#NFT-불러오기-페이지) 
->- [게임 플레이 화면](https://github.com/KUnity/AR_Mobile_Fishing_Game/wiki#게임-플레이-화면) 
->- [상점](https://github.com/KUnity/AR_Mobile_Fishing_Game/wiki#상점) 
->- [인벤토리 및 수족관](https://github.com/KUnity/AR_Mobile_Fishing_Game/wiki#인벤토리-및-수족관) 
->- [도감 및 랭킹](https://github.com/KUnity/AR_Mobile_Fishing_Game/wiki#도감-및-랭킹)
->- [서버 구현 방식](https://github.com/KUnity/AR_Mobile_Fishing_Game/wiki#서버-구현-방식)
-
-<br/>
-
-# 홈 화면 
-
-<br/>
+## 🏠 홈 화면 
 
 
-# NFT 불러오기 페이지 
+## 💰 NFT 불러오기 
 
-<br/>
+## 🎮 게임 플레이 기능
 
-# 게임 플레이 화면 
+## 🛒상점 
 
-<br/>
+## 🎁 인벤토리 및 수족관
 
-# 상점 
+## 🏅 도감 및 랭킹 
 
-<br/>
-
-# 인벤토리 및 수족관
-
- <br/>
-
-
-# 도감 및 랭킹 
-
-<br/>
-
-
-# 서버 구현 방식 
-
-<br/>
+## 💾 서버 
