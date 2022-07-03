@@ -24,6 +24,8 @@
   
 기본 미끼를 제외한 미끼들은 한번 사용할 때마다 수량이 차감 됩니다. 
 
+<br/>
+
 ### 🐳수족관 
 <img src="https://user-images.githubusercontent.com/77582221/177036897-f51ebdaf-685f-45b1-b9a2-18fad24604b6.PNG" alt="수족관" width="80%"/> 
 
