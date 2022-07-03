@@ -18,11 +18,15 @@
 
 ## 🎁 인벤토리 및 수족관
 ### 🎣 인벤토리
+<img src="https://user-images.githubusercontent.com/77582221/177036701-679a20e4-2f42-43fe-b3a9-9c8fd0dbb008.PNG" alt="인벤토리" width="80%"/> 
+
 사용할 낚싯대와 미끼를 선택할 수 있습니다. 
   
 기본 미끼를 제외한 미끼들은 한번 사용할 때마다 수량이 차감 됩니다. 
 
 ### 🐳수족관 
+<img src="https://user-images.githubusercontent.com/77582221/177036709-fbb73070-7c52-4624-bb5d-5584e537c3b3.PNG" alt="수족관" width="80%"/> 
+
 수족관에는 잡은 물고기를 확인할 수 있습니다.
   
 물고기를 선택하면 해당 물고기의 수량과 정보가 나타납니다. 
