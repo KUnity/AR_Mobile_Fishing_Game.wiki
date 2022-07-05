@@ -56,6 +56,10 @@
 
 서버는 '뒤끝 서버'를 사용하여 구현하였습니다.
 
+<br/>
+
 <img src="https://user-images.githubusercontent.com/57510872/177350911-c8b82a95-4fd8-4f44-9afa-67a65302a1b1.PNG" alt="데이터 테이블" width="80%"/>
 
 뒤끝 서버에서 유저들의 데이터를 관리합니다.
+
+<br/>
