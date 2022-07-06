@@ -38,9 +38,9 @@
 
 ## 🏅 도감 및 랭킹
 
-### 🏅 도감
+### 📕 도감
 
-### 🏅 랭킹
+### 🏆 랭킹
 <img src="https://user-images.githubusercontent.com/57510872/177340330-a9669ad5-3605-41f4-be64-bdf587ceed23.PNG" alt="랭킹" width="80%"/>
 
 랭킹에서 자신과 다른 유저의 등수를 확인할 수 있습니다.
