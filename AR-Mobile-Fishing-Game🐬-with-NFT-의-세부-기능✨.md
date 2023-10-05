@@ -13,8 +13,8 @@
 ## 💰 NFT 불러오기 
 
 ## 🎮 게임 플레이 기능
-<img src="https://github.com/KUnity/AR_Mobile_Fishing_Game/assets/77566434/95c962f3-7342-4793-a3cc-4034c0d08a0c" alt="낚시1" width="45%"/> 
-<img src="https://github.com/KUnity/AR_Mobile_Fishing_Game/assets/77566434/843d36cb-b99a-4142-a012-1e9d7ee43d08" alt="낚시2" width="30%"/>
+<img src="https://github.com/hyeon23/hyeon23/assets/77566434/c230b010-fc47-4c6e-9d41-9841fd47dc84" alt="낚시1" width="45%"/> 
+<img src="https://github.com/hyeon23/hyeon23/assets/77566434/1a881953-338a-4b14-876e-e29efe0be525" alt="낚시2" width="30%"/>
 <br/>
 
 AR 모바일 환경에서 모바일 기기의 움직임을 입력받아 캐스팅하는 움직임을 연출합니다.
@@ -26,7 +26,7 @@ AR 모바일 환경에서 모바일 기기의 움직임을 입력받아 캐스�
 낚싯대의 게이지에 맞춰 릴링을 수행하며, 시간제한 안에 물고기의 HP가 0이 되면 낚시 성공, 아니면 낚시 실패입니다.
 
 ## 🛒상점 
-<img src="https://github.com/KUnity/AR_Mobile_Fishing_Game/assets/77566434/ee628df9-10e5-4a11-b6ac-b545564261a7" alt="상점" width="40%"/>
+<img src="https://github.com/hyeon23/hyeon23/assets/77566434/97ddd2c9-bfbe-4f40-a3f2-b1f0062f44e4" alt="상점" width="40%"/>
 <br/>
 낚싯대와 미끼를 구매할 수 있습니다.
 
