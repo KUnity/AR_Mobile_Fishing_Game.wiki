@@ -13,6 +13,9 @@
 ## 💰 NFT 불러오기 
 
 ## 🎮 게임 플레이 기능
+<img src="https://github.com/KUnity/AR_Mobile_Fishing_Game/assets/77566434/95c962f3-7342-4793-a3cc-4034c0d08a0c" alt="낚시1" width="600"/> 
+<img src="https://github.com/KUnity/AR_Mobile_Fishing_Game/assets/77566434/843d36cb-b99a-4142-a012-1e9d7ee43d08" alt="낚시2" width="400"/>
+<br/>
 
 AR 모바일 환경에서 모바일 기기의 움직임을 입력받아 캐스팅하는 움직임을 연출합니다.
 
@@ -23,7 +26,8 @@ AR 모바일 환경에서 모바일 기기의 움직임을 입력받아 캐스�
 낚싯대의 게이지에 맞춰 릴링을 수행하며, 시간제한 안에 물고기의 HP가 0이 되면 낚시 성공, 아니면 낚시 실패입니다.
 
 ## 🛒상점 
-
+<img src="https://github.com/KUnity/AR_Mobile_Fishing_Game/assets/77566434/ee628df9-10e5-4a11-b6ac-b545564261a7" alt="상점" width="500"/>
+<br/>
 낚싯대와 미끼를 구매할 수 있습니다.
 
 낚싯대는 구매 후, 영구적으로 사용 가능하고, 미끼는 소모품으로 사용 시, 수량이 차감됩니다.
